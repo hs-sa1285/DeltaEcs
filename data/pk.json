@@ -1,0 +1,884 @@
+[
+  {
+    "n": "National Physics Talent Contest (NPTC) -> IPhO",
+    "cat": "Olympiad",
+    "sub": [
+      "Physics"
+    ],
+    "t": 1,
+    "r": 1,
+    "reg": "National",
+    "ctry": "Pakistan (PIEAS, Islamabad)",
+    "elig": "Matric/O-Level, FSc-I/A-Level-I; age <20 on 30 Jun; >=60% in core subjects",
+    "gr": [
+      "9",
+      "10",
+      "11"
+    ],
+    "acc": "~50 shortlisted -> training camp -> top ~5 represent Pakistan at IPhO",
+    "part": "National pool -> ~5-member team",
+    "dl": "Annual national screening test (cycle announced by STEM Careers Program)",
+    "dlm": "Varies",
+    "tl": "National screening -> training camp (PIEAS) -> top 5 -> IPhO (July)",
+    "res": "Spring/Summer",
+    "cost": "Fully funded (HEC/PIEAS)",
+    "aid": "Fully funded; performance-based prize money",
+    "url": "https://stem.edu.pk/",
+    "desc": "The physics arm of the National Science Talent Contest (NSTC), run by PIEAS + HEC's STEM Careers Program; the official route to Pakistan's IPhO team.",
+    "sk": [
+      "Olympiad physics",
+      "Problem solving",
+      "Lab"
+    ],
+    "imp": "The single most prestigious physics pathway in Pakistan: selection (let alone an IPhO medal) is elite, plus direct PIEAS admission and a track record of scholarships to MIT/Stanford/Oxbridge.",
+    "hi": true,
+    "alum": "Pakistan won bronze at IPhO 2025 via this pathway; NSTC alumni have reached Harvard, MIT, Stanford and Oxford.",
+    "just": "It is the official, fully-funded national selection for the International Physics Olympiad.",
+    "v": "Verified — NSTC structure & benefits (PIEAS/HEC STEM Careers Program; Wikipedia)."
+  },
+  {
+    "n": "National Mathematics Talent Contest (NMTC) -> IMO",
+    "cat": "Olympiad",
+    "sub": [
+      "Mathematics"
+    ],
+    "t": 1,
+    "r": 2,
+    "reg": "National",
+    "ctry": "Pakistan (SMS, GCU Lahore)",
+    "elig": "Matric/O-Level, FSc-I/A-Level-I; age <20 on 30 Jun; >=60% in core subjects",
+    "gr": [
+      "9",
+      "10",
+      "11"
+    ],
+    "acc": "~50 shortlisted -> training camp -> top ~6 represent Pakistan at IMO",
+    "part": "National pool -> ~6-member team",
+    "dl": "Annual national screening test",
+    "dlm": "Varies",
+    "tl": "National screening -> training camp -> top 6 -> IMO (July)",
+    "res": "Spring/Summer",
+    "cost": "Fully funded (HEC/PIEAS)",
+    "aid": "Fully funded; performance-based prize money",
+    "url": "https://stem.edu.pk/imo/",
+    "desc": "The mathematics arm of NSTC (administered via GCU Lahore's School of Mathematical Sciences); the official route to Pakistan's IMO team.",
+    "sk": [
+      "Olympiad math",
+      "Proof",
+      "Problem solving"
+    ],
+    "imp": "The most prestigious math pathway in Pakistan; national-team selection is an elite signal, with direct PIEAS admission and strong onward placement.",
+    "hi": true,
+    "alum": "Pakistan has competed at the IMO since 2005 via this pathway.",
+    "just": "It is the official, fully-funded national selection for the International Mathematical Olympiad.",
+    "v": "Verified — NSTC structure (PIEAS/HEC; Wikipedia)."
+  },
+  {
+    "n": "National Chemistry Talent Contest (NCTC) -> IChO",
+    "cat": "Olympiad",
+    "sub": [
+      "Chemistry"
+    ],
+    "t": 1,
+    "r": 3,
+    "reg": "National",
+    "ctry": "Pakistan (H.E.J., Univ. of Karachi)",
+    "elig": "Matric/O-Level, FSc-I/A-Level-I; age <20 on 30 Jun; >=60% in core subjects",
+    "gr": [
+      "9",
+      "10",
+      "11"
+    ],
+    "acc": "~50 shortlisted -> training camp -> top ~4 represent Pakistan at IChO",
+    "part": "National pool -> ~4-member team",
+    "dl": "Annual national screening test",
+    "dlm": "Varies",
+    "tl": "National screening -> training camp (H.E.J.) -> top 4 -> IChO (July)",
+    "res": "Spring/Summer",
+    "cost": "Fully funded (HEC/PIEAS)",
+    "aid": "Fully funded; performance-based prize money",
+    "url": "https://stem.edu.pk/",
+    "desc": "The chemistry arm of NSTC (training at the H.E.J. Research Institute of Chemistry, University of Karachi); the official route to Pakistan's IChO team.",
+    "sk": [
+      "Olympiad chemistry",
+      "Lab technique",
+      "Problem solving"
+    ],
+    "imp": "Pakistan's most prestigious chemistry pathway; selection is elite, with direct PIEAS admission and strong onward outcomes.",
+    "hi": true,
+    "alum": "Pakistan has competed at IChO since 2006 via this pathway.",
+    "just": "It is the official, fully-funded national selection for the International Chemistry Olympiad.",
+    "v": "Verified — NSTC structure (PIEAS/HEC; Wikipedia)."
+  },
+  {
+    "n": "National Biology Talent Contest (NBTC) -> IBO",
+    "cat": "Olympiad",
+    "sub": [
+      "Biology"
+    ],
+    "t": 1,
+    "r": 4,
+    "reg": "National",
+    "ctry": "Pakistan (NIBGE, Faisalabad)",
+    "elig": "Matric/O-Level, FSc-I/A-Level-I; age <20 on 30 Jun; >=60% in core subjects",
+    "gr": [
+      "9",
+      "10",
+      "11"
+    ],
+    "acc": "~50 shortlisted -> training camp -> top ~4 represent Pakistan at IBO",
+    "part": "National pool -> ~4-member team",
+    "dl": "Annual national screening test",
+    "dlm": "Varies",
+    "tl": "National screening -> training camp (NIBGE) -> top 4 -> IBO (July)",
+    "res": "Spring/Summer",
+    "cost": "Fully funded (HEC/PIEAS)",
+    "aid": "Fully funded; performance-based prize money",
+    "url": "https://stem.edu.pk/",
+    "desc": "The biology arm of NSTC (training at NIBGE, Faisalabad); the official route to Pakistan's IBO team.",
+    "sk": [
+      "Olympiad biology",
+      "Lab practicals",
+      "Data analysis"
+    ],
+    "imp": "Pakistan's most prestigious biology pathway; in 2025 it produced the nation's first-ever IBO gold.",
+    "hi": true,
+    "alum": "Abdul Raffay Paracha won Pakistan's first IBO gold (2025) via this pathway.",
+    "just": "It is the official, fully-funded national selection for the International Biology Olympiad.",
+    "v": "Verified — NSTC structure; Pakistan's first IBO gold in 2025 (news; PIEAS/HEC)."
+  },
+  {
+    "n": "Pakistan Informatics Olympiad -> IOI",
+    "cat": "Olympiad",
+    "sub": [
+      "Computer Science"
+    ],
+    "t": 2,
+    "r": 1,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "Pre-university programmers; via national informatics selection",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "National selection -> small team to IOI",
+    "part": "National pool -> ~4-member team",
+    "dl": "National rounds (cycle varies)",
+    "dlm": "Varies",
+    "tl": "National selection -> training -> IOI (summer)",
+    "res": "Summer",
+    "cost": "Typically funded for the national team",
+    "aid": "Team support varies",
+    "url": "https://ioinformatics.org/",
+    "desc": "Pakistan's national informatics-olympiad selection that forms the team for the International Olympiad in Informatics.",
+    "sk": [
+      "Algorithms",
+      "Competitive programming",
+      "Problem solving"
+    ],
+    "imp": "The most prestigious CS-olympiad pathway available to Pakistani students; national-team selection is a strong CS signal.",
+    "hi": true,
+    "alum": "Feeds Pakistan's IOI delegation.",
+    "just": "It is the national route to the world's premier informatics olympiad.",
+    "v": "Estimate — confirm the current national organizer and selection schedule."
+  },
+  {
+    "n": "National Olympiad in AI (Pakistan) -> IOAI",
+    "cat": "Olympiad",
+    "sub": [
+      "AI & Data",
+      "Computer Science"
+    ],
+    "t": 2,
+    "r": 2,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "Pre-university; via Pakistan's national AI-olympiad selection (Pakistan is among IOAI's 130+ accredited countries)",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "National selection -> team to IOAI",
+    "part": "National pool -> up to 2 teams of 4",
+    "dl": "National/regional selection (early-mid 2026)",
+    "dlm": "Varies",
+    "tl": "National selection -> IOAI (Astana, Aug 2026)",
+    "res": "August",
+    "cost": "Some delegations receive IOAI financial assistance",
+    "aid": "Possible subsidy",
+    "url": "https://ioai-official.org/",
+    "desc": "Pakistan's national pathway to the International Olympiad in Artificial Intelligence; selection routes may run via a national or Asia-Pacific (APOAI) olympiad.",
+    "sk": [
+      "Machine learning",
+      "AI problem solving",
+      "Python"
+    ],
+    "imp": "A very current, high-value CS/AI pathway; among the most forward-looking national olympiad routes.",
+    "hi": true,
+    "alum": "IOAI accredits 130+ countries/territories incl. across the region.",
+    "just": "It is the national route to the world's premier AI olympiad, in the most in-demand field.",
+    "v": "Estimate — confirm Pakistan's exact NOAI/regional selection route and dates."
+  },
+  {
+    "n": "LUMS PsiFi",
+    "cat": "Science & tech olympiad",
+    "sub": [
+      "Computer Science",
+      "Engineering"
+    ],
+    "t": 4,
+    "r": 1,
+    "reg": "Lahore (LUMS)",
+    "ctry": "Pakistan",
+    "elig": "School & college students nationwide; team-based across many events",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; ~1,200 participants nationally",
+    "part": "~1,200 participants",
+    "dl": "Registration in autumn (event late December)",
+    "dlm": "Dec",
+    "tl": "Register -> compete across events at LUMS (late Dec)",
+    "res": "December",
+    "cost": "Registration/team fees",
+    "aid": "Varies",
+    "url": "https://spades.lums.edu.pk/",
+    "desc": "Pakistan's largest student-run science & technology olympiad (by SPADES at LUMS): dozens of physics, CS, engineering and creative events, plus the HackX hackathon.",
+    "sk": [
+      "STEM events",
+      "Coding",
+      "Teamwork"
+    ],
+    "imp": "The flagship national science olympiad experience; strong placements are a recognized national credential and great exposure.",
+    "hi": false,
+    "alum": "Draws top schools and universities (NUST, GIKI, FCCU, Kinnaird).",
+    "just": "The largest, most established national science olympiad, hosted by a top university.",
+    "v": "Verified — largest national science olympiad, ~1,200 participants, late Dec (SPADES/LUMS)."
+  },
+  {
+    "n": "National Engineering Robotics Contest (NERC)",
+    "cat": "Robotics competition",
+    "sub": [
+      "Robotics",
+      "Engineering"
+    ],
+    "t": 3,
+    "r": 1,
+    "reg": "Islamabad (NUST CEME)",
+    "ctry": "Pakistan",
+    "elig": "School & university teams nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; advance through rounds",
+    "part": "National field of teams",
+    "dl": "Registration ahead of the annual contest",
+    "dlm": "Varies",
+    "tl": "Register -> build robot -> compete at NUST CEME",
+    "res": "Varies",
+    "cost": "Team/registration costs",
+    "aid": "Varies",
+    "url": "https://nerc.ceme.nust.edu.pk/",
+    "desc": "Pakistan's flagship national robotics contest, hosted by NUST's College of E&ME.",
+    "sk": [
+      "Robotics",
+      "Engineering design",
+      "Teamwork"
+    ],
+    "imp": "The most recognized national robotics credential; winning is a strong engineering signal domestically.",
+    "hi": false,
+    "alum": "Long-running national robotics flagship.",
+    "just": "Premier national robotics competition at a top engineering university.",
+    "v": "Estimate — confirm the current edition's dates/registration."
+  },
+  {
+    "n": "NASCON (FAST-NUCES)",
+    "cat": "Tech olympiad",
+    "sub": [
+      "Computer Science",
+      "Engineering",
+      "Business & Entrepreneurship"
+    ],
+    "t": 3,
+    "r": 2,
+    "reg": "Islamabad (FAST-NUCES)",
+    "ctry": "Pakistan",
+    "elig": "School & university students nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry across many tech & business events",
+    "part": "National participation",
+    "dl": "Registration ahead of the annual event",
+    "dlm": "Varies",
+    "tl": "Register -> compete across events at FAST",
+    "res": "Varies",
+    "cost": "Registration/event fees",
+    "aid": "Varies",
+    "url": "https://nascon.nu.edu.pk/",
+    "desc": "A major national technology olympiad at FAST-NUCES spanning programming, engineering, gaming and business events.",
+    "sk": [
+      "Programming",
+      "Tech events",
+      "Teamwork"
+    ],
+    "imp": "A well-regarded national tech-competition credential, especially for CS-leaning students.",
+    "hi": false,
+    "alum": "One of the country's larger tech festivals.",
+    "just": "Established national tech olympiad at a leading CS university.",
+    "v": "Estimate — confirm the current edition's dates/registration."
+  },
+  {
+    "n": "IEEE GIKI / GIKI Science Olympiad",
+    "cat": "STEM olympiad",
+    "sub": [
+      "Engineering"
+    ],
+    "t": 3,
+    "r": 3,
+    "reg": "Topi, KPK (GIKI)",
+    "ctry": "Pakistan",
+    "elig": "School & university students nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry across STEM/engineering events",
+    "part": "National participation",
+    "dl": "Registration ahead of the annual event",
+    "dlm": "Varies",
+    "tl": "Register -> compete at GIKI",
+    "res": "Varies",
+    "cost": "Registration/event fees",
+    "aid": "Varies",
+    "url": "https://giki.edu.pk/",
+    "desc": "GIKI's national STEM/engineering competitions, a recognized fixture on Pakistan's olympiad circuit.",
+    "sk": [
+      "Engineering",
+      "STEM events",
+      "Teamwork"
+    ],
+    "imp": "A respected national engineering-competition credential.",
+    "hi": false,
+    "alum": "GIKI teams compete strongly nationally and abroad.",
+    "just": "Hosted by a top national engineering institute.",
+    "v": "Estimate — confirm the specific event/dates."
+  },
+  {
+    "n": "HackX (LUMS PsiFi Hackathon)",
+    "cat": "Hackathon",
+    "sub": [
+      "Computer Science",
+      "AI & Data",
+      "Business & Entrepreneurship"
+    ],
+    "t": 3,
+    "r": 4,
+    "reg": "Lahore (LUMS)",
+    "ctry": "Pakistan",
+    "elig": "Coding/entrepreneurship teams nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; selected for the 54-hour finale",
+    "part": "National participation",
+    "dl": "Registration via PsiFi (late December)",
+    "dlm": "Dec",
+    "tl": "Register -> 54-hour build & pitch at LUMS",
+    "res": "December",
+    "cost": "Registration/team fees",
+    "aid": "Varies",
+    "url": "https://spades.lums.edu.pk/",
+    "desc": "The flagship 54-hour hackathon within LUMS PsiFi, where teams build and pitch to industry judges.",
+    "sk": [
+      "Hacking/building",
+      "Pitching",
+      "Teamwork"
+    ],
+    "imp": "A strong national build credential, especially for CS/startup-minded students.",
+    "hi": false,
+    "alum": "Sponsored by national tech companies.",
+    "just": "The country's marquee student hackathon, at a top university.",
+    "v": "Estimate — confirm the current edition's dates."
+  },
+  {
+    "n": "University Math/Science Olympiads (NUST, IBA, etc.)",
+    "cat": "Olympiad",
+    "sub": [
+      "Mathematics"
+    ],
+    "t": 4,
+    "r": 2,
+    "reg": "National",
+    "ctry": "Pakistan (various universities)",
+    "elig": "School & university students; event-specific",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; university-hosted",
+    "part": "Varies by event",
+    "dl": "Registration per event",
+    "dlm": "Varies",
+    "tl": "Register -> compete at the hosting university",
+    "res": "Varies",
+    "cost": "Registration fees",
+    "aid": "Varies",
+    "url": "https://nust.edu.pk/event-category/competitions/",
+    "desc": "University-hosted math/science olympiads (e.g. NUST, IBA) that offer solid regional recognition.",
+    "sk": [
+      "Problem solving",
+      "Subject knowledge",
+      "Teamwork"
+    ],
+    "imp": "A respectable regional credential; weight depends on the hosting institution and result.",
+    "hi": false,
+    "alum": "Common stepping stones on the national circuit.",
+    "just": "University-backed and reputable, though below the national flagships.",
+    "v": "Estimate — confirm specific events/eligibility."
+  },
+  {
+    "n": "National Debating & MUN Circuit (LUMUN, IBA, etc.)",
+    "cat": "Debate / Model UN",
+    "sub": [
+      "Debate & Public Speaking",
+      "Social Science & Policy"
+    ],
+    "t": 4,
+    "r": 3,
+    "reg": "National",
+    "ctry": "Pakistan (various hosts)",
+    "elig": "School & college delegates nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; awards to top delegates/speakers",
+    "part": "National circuit participation",
+    "dl": "Registration per conference",
+    "dlm": "Varies",
+    "tl": "Register -> conference rounds -> delegate/speaker awards",
+    "res": "Varies",
+    "cost": "Delegation fees",
+    "aid": "Varies",
+    "url": "https://lumun.lums.edu.pk/",
+    "desc": "Pakistan's competitive debating and Model UN circuit (e.g. LUMUN at LUMS and peer conferences) where top awards carry national recognition.",
+    "sk": [
+      "Debate",
+      "Public speaking",
+      "Diplomacy"
+    ],
+    "imp": "A solid national soft-skills credential; strongest with Best-Delegate / top-speaker awards or a path to international MUN.",
+    "hi": false,
+    "alum": "Top circuits feed international MUN.",
+    "just": "Well-known nationally, with prestige scaling by award and conference profile.",
+    "v": "Estimate — confirm specific conferences/dates."
+  },
+  {
+    "n": "Commercial National Olympiads (Great Future / ICC / NTPA-style)",
+    "cat": "Olympiad",
+    "sub": [
+      "STEM (general)",
+      "Academics & Interdisciplinary"
+    ],
+    "t": 5,
+    "r": 1,
+    "reg": "Commercial / Online",
+    "ctry": "Pakistan",
+    "elig": "Grades 1-12; pay-to-enter via schools/individuals",
+    "gr": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open participation; tiered certificates/badges",
+    "part": "Mass participation",
+    "dl": "Multiple online MCQ rounds across the year",
+    "dlm": "Varies",
+    "tl": "Register (fee) -> online MCQ rounds -> certificates",
+    "res": "Varies",
+    "cost": "Paid registration (e.g. a few hundred PKR)",
+    "aid": "Occasional small cash awards",
+    "url": "https://greatfuture.org.pk/",
+    "desc": "Fee-based, MCQ-style 'national olympiads' run by private organizers (e.g. Great Future, ICC/Copernicus-TIMO chapters, NTPA). Broad participation and easy certificates.",
+    "sk": [
+      "Test-taking",
+      "Subject MCQs"
+    ],
+    "imp": "Low real admissions weight: these are accessible, paid, mass-participation contests — useful for practice/confidence, not as a marquee credential.",
+    "hi": false,
+    "alum": "Very large participant bases nationwide.",
+    "just": "Included candidly: easy to enter and widely marketed, but limited genuine prestige.",
+    "v": "Estimate — several competing private organizers; verify the specific one."
+  },
+  {
+    "n": "Pakistan Young Physicists' Tournament (PYPT) -> IYPT",
+    "cat": "Olympiad",
+    "sub": [
+      "Physics"
+    ],
+    "t": 2,
+    "r": 3,
+    "reg": "National",
+    "ctry": "Pakistan (PYIMS)",
+    "elig": "School & college teams nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "National selection -> Pakistan's IYPT team",
+    "part": "National field of teams",
+    "dl": "Annual cycle (PYIMS)",
+    "dlm": "Varies",
+    "tl": "National tournament -> selection -> IYPT",
+    "res": "Summer",
+    "cost": "Team costs; some support",
+    "aid": "Varies",
+    "url": "https://www.pyims.com/",
+    "desc": "Pakistan's national 'Physics Fights' tournament that selects the country's team for the International Young Physicists' Tournament.",
+    "sk": [
+      "Open-ended physics research",
+      "Scientific debate",
+      "Teamwork"
+    ],
+    "imp": "A prestigious national physics-research credential and the route to the IYPT; distinct from the exam-based NPTC.",
+    "hi": true,
+    "alum": "Pakistan's national pathway to the IYPT.",
+    "just": "The national selection for a recognized international physics tournament.",
+    "v": "Estimate — confirm the current PYPT cycle/organizer."
+  },
+  {
+    "n": "Pakistan Team Selection -> International Economics Olympiad (IEO)",
+    "cat": "Olympiad",
+    "sub": [
+      "Economics",
+      "Business & Entrepreneurship"
+    ],
+    "t": 2,
+    "r": 4,
+    "reg": "National",
+    "ctry": "Pakistan (LUMS-linked)",
+    "elig": "Pre-university; via national economics-olympiad selection",
+    "gr": [
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "National selection -> Pakistan's IEO team",
+    "part": "National pool -> ~5-member team",
+    "dl": "National cycle (varies)",
+    "dlm": "Varies",
+    "tl": "National selection -> training -> IEO",
+    "res": "Summer",
+    "cost": "Team support varies",
+    "aid": "Varies",
+    "url": "https://ecolymp.org/",
+    "desc": "Pakistan's national route to the International Economics Olympiad; LUMS-linked teams have medalled internationally.",
+    "sk": [
+      "Economics",
+      "Financial literacy",
+      "Case analysis"
+    ],
+    "imp": "The most prestigious economics-olympiad pathway for Pakistani students; national-team selection is a strong signal.",
+    "hi": true,
+    "alum": "LUMS-led Team Pakistan has medalled at the IEO.",
+    "just": "The national route to a globally recognized economics olympiad.",
+    "v": "Estimate — confirm the current national selection route."
+  },
+  {
+    "n": "National Science Bowl Pakistan",
+    "cat": "Quiz competition",
+    "sub": [
+      "STEM (general)"
+    ],
+    "t": 3,
+    "r": 5,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "School teams nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; advance through rounds",
+    "part": "National field of teams",
+    "dl": "Annual cycle",
+    "dlm": "Varies",
+    "tl": "Regional rounds -> national final",
+    "res": "Varies",
+    "cost": "Registration fee",
+    "aid": "Varies",
+    "url": "https://sciencebowl.pk/",
+    "desc": "A national fast-recall science quiz competition for Pakistani school teams.",
+    "sk": [
+      "Science recall",
+      "Quiz speed",
+      "Teamwork"
+    ],
+    "imp": "A recognized national quiz credential, strongest with a national-level placement.",
+    "hi": false,
+    "alum": "National science-quiz circuit.",
+    "just": "Established national quiz competition.",
+    "v": "Estimate — confirm the current edition."
+  },
+  {
+    "n": "RoboSprint (CASE)",
+    "cat": "Robotics competition",
+    "sub": [
+      "Robotics",
+      "Engineering"
+    ],
+    "t": 4,
+    "r": 4,
+    "reg": "Islamabad (CASE)",
+    "ctry": "Pakistan",
+    "elig": "School & university teams nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open entry; advance through rounds",
+    "part": "National participation",
+    "dl": "Annual cycle",
+    "dlm": "Varies",
+    "tl": "Register -> compete at CASE",
+    "res": "Varies",
+    "cost": "Team/registration costs",
+    "aid": "Varies",
+    "url": "https://case.edu.pk/",
+    "desc": "A national robotics competition hosted by the Center for Advanced Studies in Engineering (CASE), Islamabad.",
+    "sk": [
+      "Robotics",
+      "Engineering",
+      "Teamwork"
+    ],
+    "imp": "A respected national robotics credential within Pakistan's circuit.",
+    "hi": false,
+    "alum": "Part of the national robotics scene (NERC/GIKI/FLL).",
+    "just": "University-hosted national robotics competition.",
+    "v": "Estimate — confirm the current edition."
+  },
+  {
+    "n": "National Spelling Bee (Dawn / The News)",
+    "cat": "Language competition",
+    "sub": [
+      "Languages & Linguistics"
+    ],
+    "t": 4,
+    "r": 5,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "School students nationwide (age categories)",
+    "gr": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "School rounds -> regional -> national final",
+    "part": "Large national participation",
+    "dl": "Annual cycle",
+    "dlm": "Varies",
+    "tl": "School -> city/regional -> national final",
+    "res": "Varies",
+    "cost": "Often school-sponsored",
+    "aid": "Varies",
+    "url": "https://www.dawn.com/",
+    "desc": "Pakistan's well-known national spelling competition (run via major media houses) with school-to-national rounds.",
+    "sk": [
+      "Spelling",
+      "Vocabulary",
+      "Composure"
+    ],
+    "imp": "A recognized national language credential, especially with a strong national-round result.",
+    "hi": false,
+    "alum": "Widely covered national competition.",
+    "just": "Well-known nationally, with prestige scaling by placement.",
+    "v": "Estimate — confirm the current organizer/edition."
+  },
+  {
+    "n": "Young Leaders Conference / PYLC (School of Leadership)",
+    "cat": "Leadership program",
+    "sub": [
+      "Leadership & Service"
+    ],
+    "t": 4,
+    "r": 6,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "School & college students nationwide",
+    "gr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Selective application/nomination",
+    "part": "Hundreds of delegates",
+    "dl": "Annual cycles",
+    "dlm": "Varies",
+    "tl": "Apply/nominate -> multi-day leadership conference",
+    "res": "Varies",
+    "cost": "Program fees (some scholarships)",
+    "aid": "Some scholarships",
+    "url": "https://sol.edu.pk/",
+    "desc": "Long-running national youth-leadership conferences (e.g. by the School of Leadership) developing communication and leadership.",
+    "sk": [
+      "Leadership",
+      "Public speaking",
+      "Teamwork"
+    ],
+    "imp": "A recognized national leadership credential, strongest paired with sustained initiative.",
+    "hi": false,
+    "alum": "Large alumni network in Pakistan.",
+    "just": "Established national leadership program.",
+    "v": "Estimate — confirm the current conference/dates."
+  },
+  {
+    "n": "National Youth Chess Championship",
+    "cat": "Chess competition",
+    "sub": [
+      "Chess"
+    ],
+    "t": 4,
+    "r": 7,
+    "reg": "National",
+    "ctry": "Pakistan",
+    "elig": "Age-group players nationwide via the national federation",
+    "gr": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "National qualification by age group",
+    "part": "National field",
+    "dl": "Annual cycle",
+    "dlm": "Varies",
+    "tl": "Provincial/national rounds -> championship",
+    "res": "Varies",
+    "cost": "Entry costs (sometimes supported)",
+    "aid": "Varies",
+    "url": "https://www.fide.com/",
+    "desc": "Pakistan's national youth chess championship and the route toward representing Pakistan internationally.",
+    "sk": [
+      "Chess",
+      "Strategy",
+      "Calculation"
+    ],
+    "imp": "A recognized national chess credential and a pathway to FIDE youth events.",
+    "hi": false,
+    "alum": "Feeds Pakistan's junior chess representation.",
+    "just": "National federation championship.",
+    "v": "Estimate — confirm the federation's calendar."
+  },
+  {
+    "n": "International Kangaroo Math Contest (IKMC) Pakistan",
+    "cat": "Olympiad",
+    "sub": [
+      "Mathematics"
+    ],
+    "t": 5,
+    "r": 2,
+    "reg": "Commercial / National",
+    "ctry": "Pakistan",
+    "elig": "Grades 1-12 nationwide; pay-to-enter",
+    "gr": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open participation; certificates/medals",
+    "part": "Mass participation nationwide",
+    "dl": "Annual sitting (via school)",
+    "dlm": "Varies",
+    "tl": "Single paper -> graded -> certificates",
+    "res": "Varies",
+    "cost": "Registration fee",
+    "aid": "N/A",
+    "url": "https://ikmc.kangaroo.org.pk/",
+    "desc": "The Pakistani chapter of the global Kangaroo math contest; broad, paid participation across grade bands.",
+    "sk": [
+      "Problem solving",
+      "Math MCQs"
+    ],
+    "imp": "Low admissions weight: accessible, paid, mass-participation; useful exposure, not a marquee credential.",
+    "hi": false,
+    "alum": "Very large national participation.",
+    "just": "Included candidly: widely sat, limited prestige.",
+    "v": "Estimate — confirm the current sitting."
+  },
+  {
+    "n": "International Kangaroo Science Contest (IKSC) Pakistan",
+    "cat": "Olympiad",
+    "sub": [
+      "STEM (general)"
+    ],
+    "t": 5,
+    "r": 3,
+    "reg": "Commercial / National",
+    "ctry": "Pakistan",
+    "elig": "Grades 1-12 nationwide; pay-to-enter",
+    "gr": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "acc": "Open participation; certificates/medals",
+    "part": "Mass participation nationwide",
+    "dl": "Annual sitting (via school)",
+    "dlm": "Varies",
+    "tl": "Single paper -> graded -> certificates",
+    "res": "Varies",
+    "cost": "Registration fee",
+    "aid": "N/A",
+    "url": "https://iksc.kangaroo.org.pk/",
+    "desc": "The Pakistani chapter of the Kangaroo science contest; broad, paid participation across grade bands.",
+    "sk": [
+      "Test-taking",
+      "Science MCQs"
+    ],
+    "imp": "Low admissions weight: accessible, paid, mass-participation; practice-level.",
+    "hi": false,
+    "alum": "Very large national participation.",
+    "just": "Included candidly: widely sat, limited prestige.",
+    "v": "Estimate — confirm the current sitting."
+  }
+]
